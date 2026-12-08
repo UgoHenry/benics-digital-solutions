@@ -1,342 +1,321 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Benics Digital Solutions | Data Engineering, Business Analysis & IT Consultancy</title>
-  <meta name="description" content="Benics Digital Solutions — Enterprise Data Engineering, Business Process Optimization, Predictive Analytics, ERP/CRM Integration, and IT Consultancy." />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
-    .hero-gradient { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #0f766e 100%); }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Benics Digital Solutions | Data Engineering, Analytics & Business Systems Consultancy</title>
+<meta name="description" content="SIA Benics Digital Solutions is an EU-registered consultancy in Riga, Latvia: data engineering, analytics, business analysis, ERP/CRM and digital marketing analytics for growing businesses.">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { font-family: 'IBM Plex Sans', system-ui, sans-serif; }
+  .hero { background: linear-gradient(135deg, #0b1b3a 0%, #17398a 58%, #0f766e 100%); }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; }
+  .chip { background: #1e293b; border: 1px solid #334155; border-radius: 999px; padding: .45rem 1rem; }
+  .field { width: 100%; padding: .65rem 1rem; border: 1px solid #cbd5e1; border-radius: 10px; font-size: .9rem; background: #fff; }
+  .field:focus, a:focus-visible, button:focus-visible { outline: 2px solid #1e3a8a; outline-offset: 2px; }
+  .lbl { display: block; font-size: .8rem; font-weight: 600; color: #334155; margin-bottom: .35rem; }
+  .li { padding-left: 1.1rem; position: relative; }
+  .li::before { content: ""; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; border-radius: 2px; background: #0f766e; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
 
-  <!-- NAVIGATION -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center space-x-2.5">
-        <div class="w-9 h-9 rounded-lg bg-blue-900 text-white flex items-center justify-center font-bold text-lg tracking-tight">B</div>
-        <div>
-          <span class="font-bold text-slate-900 tracking-tight text-lg">Benics</span>
-          <span class="hidden sm:inline text-xs font-medium text-teal-700 uppercase tracking-wider ml-1.5">Digital Solutions</span>
-        </div>
-      </a>
-      <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600">
-        <a href="#services" class="hover:text-blue-900 transition">Services</a>
-        <a href="#expertise" class="hover:text-blue-900 transition">Capabilities</a>
-        <a href="#portfolio" class="hover:text-blue-900 transition">Case Study</a>
-        <a href="#about" class="hover:text-blue-900 transition">About</a>
-        <a href="#contact" class="px-4 py-2 rounded-lg bg-blue-900 text-white hover:bg-blue-800 transition shadow-sm">Write Us</a>
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2.5">
+      <span class="w-9 h-9 rounded-lg bg-blue-900 text-white flex items-center justify-center font-bold text-lg">B</span>
+      <span class="font-bold text-slate-900 text-lg">Benics <span class="hidden sm:inline text-sm font-medium text-teal-700 ml-1">Digital Solutions</span></span>
+    </a>
+    <div class="flex items-center gap-8">
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600" aria-label="Main">
+        <a href="#services" class="hover:text-blue-900">Services</a>
+        <a href="#work" class="hover:text-blue-900">Case studies</a>
+        <a href="#approach" class="hover:text-blue-900">Approach</a>
+        <a href="#about" class="hover:text-blue-900">About</a>
       </nav>
+      <a href="#contact" class="px-4 py-2 rounded-lg bg-blue-900 text-white text-sm font-medium hover:bg-blue-800">Write us</a>
     </div>
-  </header>
+  </div>
+</header>
 
-  <!-- HERO SECTION -->
-  <section class="hero-gradient text-white py-20 lg:py-28">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl">
-        <div class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-teal-500/20 text-teal-200 border border-teal-400/30 mb-6">
-          Registered EU IT & Data Consultancy • Riga, Latvia
-        </div>
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
-          Turning Complex Enterprise Data Into Measurable Operational Advantage.
-        </h1>
-        <p class="text-lg sm:text-xl text-slate-200 leading-relaxed mb-8">
-          <strong>Benics Digital Solutions</strong> partners with organizations across Europe and globally to architect resilient data pipelines, streamline business processes, integrate ERP/CRM platforms, and deploy predictive analytics.
-        </p>
-        <div class="flex flex-wrap gap-4">
-          <a href="#contact" class="px-6 py-3.5 rounded-lg bg-teal-500 hover:bg-teal-400 text-slate-950 font-semibold text-sm sm:text-base transition shadow-lg">
-            Request a Consultation
-          </a>
-          <a href="#services" class="px-6 py-3.5 rounded-lg bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold text-sm sm:text-base transition">
-            Explore Our Services
-          </a>
-        </div>
-      </div>
-
-      <!-- TRUST METRICS BAR -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 pt-10 border-t border-white/15">
-        <div>
-          <div class="text-3xl font-bold text-white">10+ Years</div>
-          <div class="text-sm text-slate-300 mt-1">Enterprise Data & Business Analysis</div>
-        </div>
-        <div>
-          <div class="text-3xl font-bold text-teal-300">EU Registered</div>
-          <div class="text-sm text-slate-300 mt-1">B2B Contracts & Advisory (Latvia)</div>
-        </div>
-        <div>
-          <div class="text-3xl font-bold text-white">End-to-End</div>
-          <div class="text-sm text-slate-300 mt-1">ETL, Cloud Warehousing & ML Apps</div>
-        </div>
-        <div>
-          <div class="text-3xl font-bold text-teal-300">Cross-Sector</div>
-          <div class="text-sm text-slate-300 mt-1">Finance, Automotive, Biotech & Energy</div>
-        </div>
+<section class="hero text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-14 lg:pt-24 lg:pb-16 grid lg:grid-cols-5 gap-12 items-center">
+    <div class="lg:col-span-3">
+      <p class="inline-block px-3 py-1 rounded-full text-sm font-medium bg-teal-400/15 text-teal-200 border border-teal-300/30 mb-6">EU-registered data and IT consultancy in Riga, Latvia</p>
+      <h1 class="text-4xl sm:text-5xl font-bold tracking-tight leading-[1.1] mb-6">Turning Complex Enterprise Data Into Measurable Operational Advantage.</h1>
+      <p class="text-lg text-slate-200 leading-relaxed mb-8 max-w-2xl"><strong>Benics Digital Solutions</strong> partners with organizations across Europe and globally to architect resilient data pipelines, streamline business processes, integrate ERP/CRM platforms, and deploy predictive analytics.</p>
+      <div class="flex flex-wrap gap-4">
+        <a href="#contact" class="px-6 py-3.5 rounded-lg bg-teal-400 hover:bg-teal-300 text-slate-950 font-semibold shadow-lg">Request a consultation</a>
+        <a href="#work" class="px-6 py-3.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/25 font-semibold">See case studies</a>
       </div>
     </div>
-  </section>
-
-  <!-- CORE SERVICES (4 EXECUTIVE PILLARS) -->
-  <section id="services" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center max-w-2xl mx-auto mb-16">
-      <span class="text-xs font-bold uppercase tracking-widest text-teal-700">What We Deliver</span>
-      <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Core Consulting & Technical Services</h2>
-      <p class="text-slate-600 mt-3">Structured B2B engagements tailored for enterprises, research institutions, and growing digital businesses.</p>
-    </div>
-
-    <div class="grid md:grid-cols-2 gap-8">
-      <!-- Pillar 1 -->
-      <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition">
-        <div class="w-12 h-12 rounded-xl bg-blue-50 text-blue-900 flex items-center justify-center font-bold text-xl mb-5">01</div>
-        <h3 class="text-xl font-bold text-slate-900 mb-3">Data Engineering, Management & Quality Assurance</h3>
-        <p class="text-slate-600 text-sm leading-relaxed mb-4">
-          End-to-end architecture for reliable, audit-ready enterprise data ecosystems—from raw ingestion to cloud warehousing.
-        </p>
-        <ul class="space-y-2 text-sm text-slate-700">
-          <li>• <strong>Data Engineering & ETL Pipelines:</strong> Automated batch & cloud workflows (Informatica, Python, PySpark, Redshift, BigQuery).</li>
-          <li>• <strong>Data Cleaning, Processing & Scrubbing:</strong> Deduplication, anomaly detection, schema standardization, and reconciliation.</li>
-          <li>• <strong>Data Management & Governance:</strong> Metadata architecture, GDPR compliance, access controls, and biobank/research data workflows.</li>
-          <li>• <strong>Specialized Geophysical Data Processing:</strong> Multi-terabyte 3D seismic QC, signal processing, and subsurface dataset validation.</li>
-        </ul>
-      </div>
-
-      <!-- Pillar 2 -->
-      <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition">
-        <div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-800 flex items-center justify-center font-bold text-xl mb-5">02</div>
-        <h3 class="text-xl font-bold text-slate-900 mb-3">Business Analysis & Process Optimization</h3>
-        <p class="text-slate-600 text-sm leading-relaxed mb-4">
-          Bridging executive strategy and technical engineering to eliminate operational bottlenecks and accelerate delivery.
-        </p>
-        <ul class="space-y-2 text-sm text-slate-700">
-          <li>• <strong>Business & Requirements Analysis:</strong> BRDs, User Stories, stakeholder workshops, and Agile/Scrum product ownership.</li>
-          <li>• <strong>Business Process Analysis (BPMN & LEAN):</strong> Workflow mapping, bottleneck elimination, and change management implementation.</li>
-          <li>• <strong>Forms & Form Analysis:</strong> Digital intake optimization, validation rules, conversion funnel diagnostics, and automated routing.</li>
-          <li>• <strong>QA & Regression Testing:</strong> Structured test suites and source-to-target validation for zero-downtime releases.</li>
-        </ul>
-      </div>
-
-      <!-- Pillar 3 -->
-      <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition">
-        <div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-900 flex items-center justify-center font-bold text-xl mb-5">03</div>
-        <h3 class="text-xl font-bold text-slate-900 mb-3">Enterprise Platforms: ERP, CRM & Growth Operations</h3>
-        <p class="text-slate-600 text-sm leading-relaxed mb-4">
-          Configuring, integrating, and optimizing core business platforms to drive revenue retention and operational visibility.
-        </p>
-        <ul class="space-y-2 text-sm text-slate-700">
-          <li>• <strong>ERP Functional Consulting:</strong> SAP (SD/MM/CS) and Microsoft Dynamics AX process configuration and integration.</li>
-          <li>• <strong>CRM Architecture & Administration:</strong> Certified Salesforce administration, custom business logic, and API integrations.</li>
-          <li>• <strong>Digital Marketing & Analytics:</strong> Meta Pixel, Conversions API (CAPI), product catalog feeds, and ROI attribution.</li>
-          <li>• <strong>Sales & Client Retention Systems:</strong> Churn risk analytics, KYC/compliance onboarding workflows, and funnel optimization.</li>
-        </ul>
-      </div>
-
-      <!-- Pillar 4 -->
-      <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition">
-        <div class="w-12 h-12 rounded-xl bg-slate-100 text-slate-900 flex items-center justify-center font-bold text-xl mb-5">04</div>
-        <h3 class="text-xl font-bold text-slate-900 mb-3">Applied Data Analysis, BI & General IT Contracting</h3>
-        <p class="text-slate-600 text-sm leading-relaxed mb-4">
-          Decision-ready dashboards, predictive machine learning prototypes, and flexible B2B project execution.
-        </p>
-        <ul class="space-y-2 text-sm text-slate-700">
-          <li>• <strong>Data Analysis & Executive BI:</strong> Interactive Power BI and Streamlit dashboards backed by high-speed Parquet & SQL models.</li>
-          <li>• <strong>Predictive Analytics & Triage Models:</strong> Custom scikit-learn scoring pipelines for resource allocation and risk prioritization.</li>
-          <li>• <strong>IT Consultancy & General Contracting:</strong> Flexible B2B contract delivery, vendor coordination, and multi-disciplinary technical execution.</li>
-        </ul>
+    <div class="lg:col-span-2 hidden lg:block" aria-hidden="true">
+      <div class="rounded-2xl border border-white/20 bg-white/10 backdrop-blur p-6 space-y-3">
+        <div class="rounded-xl bg-slate-950/40 p-4"><div class="text-teal-300 text-sm font-semibold">Sources</div><div class="text-sm text-slate-200">ERP · CRM · web · ad platforms · files</div></div>
+        <div class="mx-auto h-4 w-px bg-teal-300/60"></div>
+        <div class="rounded-xl bg-slate-950/40 p-4"><div class="text-teal-300 text-sm font-semibold">Pipelines and quality checks</div><div class="text-sm text-slate-200">Automated ETL, validation, reconciliation</div></div>
+        <div class="mx-auto h-4 w-px bg-teal-300/60"></div>
+        <div class="rounded-xl bg-slate-950/40 p-4"><div class="text-teal-300 text-sm font-semibold">Warehouse and models</div><div class="text-sm text-slate-200">BigQuery · Redshift · Oracle · Parquet</div></div>
+        <div class="mx-auto h-4 w-px bg-teal-300/60"></div>
+        <div class="rounded-xl bg-teal-400 p-4 text-slate-950"><div class="text-sm font-bold">Decisions</div><div class="text-sm">Dashboards, forecasts, alerts, experiments</div></div>
       </div>
     </div>
-  </section>
+  </div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+    <dl class="grid grid-cols-2 md:grid-cols-4 gap-6 pt-8 border-t border-white/15">
+      <div><dt class="text-2xl font-bold">10+ Years</dt><dd class="text-sm text-slate-300 mt-1">Enterprise Data &amp; Business Analysis</dd></div>
+      <div><dt class="text-2xl font-bold text-teal-300">EU-registered</dt><dd class="text-sm text-slate-300 mt-1">SIA, Riga. Invoiced B2B contracts</dd></div>
+      <div><dt class="text-2xl font-bold">4 sectors</dt><dd class="text-sm text-slate-300 mt-1">Financial services, e-commerce, energy, enterprise IT</dd></div>
+      <div><dt class="text-2xl font-bold text-teal-300">1 business day</dt><dd class="text-sm text-slate-300 mt-1">Typical first response to an inquiry</dd></div>
+    </dl>
+  </div>
+</section>
 
-  <!-- TECH STACK RIBBON -->
-  <section id="expertise" class="bg-slate-900 text-slate-300 py-14">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-8">
-        <h3 class="text-sm font-bold uppercase tracking-widest text-teal-400">Enterprise & Modern Analytics Stack</h3>
-      </div>
-      <div class="flex flex-wrap justify-center gap-3 text-xs sm:text-sm font-medium">
-        <span class="px-4 py-2 rounded-full bg-slate-800 border border-slate-700">Python (pandas, scikit-learn, PySpark)</span>
-        <span class="px-4 py-2 rounded-full bg-slate-800 border border-slate-700">SQL (Oracle, BigQuery, PostgreSQL)</span>
-        <span class="px-4 py-2 rounded-full bg-slate-800 border border-slate-700">Informatica PowerCenter</span>
-        <span class="px-4 py-2 rounded-full bg-slate-800 border border-slate-700">Amazon Redshift</span>
-        <span class="px-4 py-2 rounded-full bg-slate-800 border border-slate-700">Power BI & Streamlit</span>
-        <span class="px-4 py-2 rounded-full bg-slate-800 border border-slate-700">Apache Parquet</span>
-        <span class="px-4 py-2 rounded-full bg-slate-800 border border-slate-700">SAP (SD/MM/CS) & Dynamics AX</span>
-        <span class="px-4 py-2 rounded-full bg-slate-800 border border-slate-700">Salesforce CRM</span>
-        <span class="px-4 py-2 rounded-full bg-slate-800 border border-slate-700">BPMN, LEAN & Agile/Scrum</span>
-        <span class="px-4 py-2 rounded-full bg-slate-800 border border-slate-700">Meta Conversions API</span>
-      </div>
+<section id="services" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="max-w-2xl mb-12">
+    <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">What we do</h2>
+    <p class="text-slate-600 mt-3">Four service areas that take you from business requirements to a working, documented solution.</p>
+  </div>
+  <div class="grid md:grid-cols-2 gap-6">
+    <article class="card p-8">
+      <h3 class="text-xl font-bold text-slate-900 mb-2">Data engineering and analytics</h3>
+      <p class="text-slate-600 text-sm mb-4">Trustworthy data foundations and the analysis that sits on top of them.</p>
+      <ul class="space-y-2 text-sm text-slate-700">
+        <li class="li"><strong>ETL and warehousing:</strong> batch and cloud pipelines in Python, PySpark, Informatica, Redshift and BigQuery.</li>
+        <li class="li"><strong>Data quality:</strong> deduplication, anomaly detection, source-to-target reconciliation and automated QA assertions.</li>
+        <li class="li"><strong>BI and predictive models:</strong> Power BI and Streamlit dashboards; churn, fraud and demand-forecasting models.</li>
+      </ul>
+    </article>
+    <article class="card p-8">
+      <h3 class="text-xl font-bold text-slate-900 mb-2">Business and process analysis</h3>
+      <p class="text-slate-600 text-sm mb-4">The bridge between what the business needs and what engineering builds.</p>
+      <ul class="space-y-2 text-sm text-slate-700">
+        <li class="li"><strong>Requirements:</strong> BRDs, user stories, stakeholder workshops and Agile/Scrum product ownership.</li>
+        <li class="li"><strong>Process improvement:</strong> BPMN and LEAN mapping, bottleneck removal and change management.</li>
+        <li class="li"><strong>Forms and testing:</strong> intake and form analysis, validation rules, regression and source-to-target test suites.</li>
+      </ul>
+    </article>
+    <article class="card p-8">
+      <h3 class="text-xl font-bold text-slate-900 mb-2">ERP, CRM and revenue operations</h3>
+      <p class="text-slate-600 text-sm mb-4">Core business platforms configured, integrated and kept clean.</p>
+      <ul class="space-y-2 text-sm text-slate-700">
+        <li class="li"><strong>ERP:</strong> SAP (SD, MM, CS) and Microsoft Dynamics AX functional consulting and integration.</li>
+        <li class="li"><strong>CRM:</strong> Salesforce administration by a certified administrator, custom logic and API integrations.</li>
+        <li class="li"><strong>Sales and retention:</strong> funnel optimisation, churn-risk analytics and compliant client-onboarding workflows.</li>
+      </ul>
+    </article>
+    <article class="card p-8">
+      <h3 class="text-xl font-bold text-slate-900 mb-2">Digital marketing and analytics</h3>
+      <p class="text-slate-600 text-sm mb-4">Campaigns built around measurable goals, so you know which spend and which changes actually work.</p>
+      <ul class="space-y-2 text-sm text-slate-700">
+        <li class="li"><strong>Tracking and attribution:</strong> conversion tracking set up and audited across Google, LinkedIn and Meta, including the Meta Pixel, Conversions API and product-catalogue feeds.</li>
+        <li class="li"><strong>Campaign setup and optimisation:</strong> Google Ads, LinkedIn Ads and Meta campaigns planned around conversion goals and ROI.</li>
+        <li class="li"><strong>Experimentation and reporting:</strong> A/B tests with clear ship or hold recommendations, plus funnel, cohort and ROI dashboards.</li>
+      </ul>
+    </article>
+  </div>
+  <div class="grid md:grid-cols-2 gap-6 mt-6">
+    <article class="card p-8">
+      <h3 class="text-xl font-bold text-slate-900 mb-2">Specialized geophysical data processing</h3>
+      <p class="text-sm text-slate-700">Multi-terabyte 3D seismic QC, signal processing and subsurface dataset validation.</p>
+    </article>
+    <article class="card p-8">
+      <h3 class="text-xl font-bold text-slate-900 mb-2">IT consultancy and general contracting</h3>
+      <p class="text-sm text-slate-700">Flexible B2B contract delivery, vendor coordination and multi-disciplinary technical execution.</p>
+    </article>
+  </div>
+</section>
+
+<section class="bg-slate-900 text-slate-300 py-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h3 class="text-center text-lg font-semibold text-white mb-6">Tools we work with</h3>
+    <div class="flex flex-wrap justify-center gap-3 text-sm">
+      <span class="chip">Python: pandas, scikit-learn, PySpark</span><span class="chip">SQL: Oracle, BigQuery, PostgreSQL</span><span class="chip">Informatica PowerCenter</span><span class="chip">Amazon Redshift</span><span class="chip">Power BI and Streamlit</span><span class="chip">Apache Parquet</span><span class="chip">SAP and Dynamics AX</span><span class="chip">Salesforce</span><span class="chip">BPMN, LEAN, Agile</span><span class="chip">Google Ads, LinkedIn Ads, Meta Conversions API</span>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- FEATURED CASE STUDY -->
-  <section id="portfolio" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-      <div class="p-8 lg:p-12 grid lg:grid-cols-3 gap-8 items-center">
-        <div class="lg:col-span-2">
-          <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Featured Technical Case Study</span>
-          <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-2 mb-4">
-            Community Health Screening & Predictive Triage Analytics
-          </h3>
-          <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
-            Engineered an end-to-end data pipeline and machine learning triage tool across 157,894 health survey records—combining anti-leakage Logistic Regression scoring (85.1% recall), sub-2-second Streamlit dashboards backed by Snappy Parquet aggregations, and Google BigQuery / PySpark scalability validation.
-          </p>
-          <div class="flex flex-wrap gap-4">
-            <a href="https://github.com/UgoHenry/digital-solution-health-analytics" target="_blank" rel="noopener" class="inline-flex items-center px-5 py-2.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition">
-              View Architecture on GitHub →
-            </a>
-          </div>
+<section id="work" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="max-w-3xl mb-12">
+    <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Featured technical case studies</h2>
+    <p class="text-slate-600 mt-3">Each case study takes a common commercial problem from raw data to a recommended business action, with every step published in full on GitHub.</p>
+  </div>
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <article class="card p-7 flex flex-col">
+      <h3 class="text-lg font-bold text-slate-900">Churn and revenue-retention engine</h3>
+      <p class="text-sm text-slate-600 mt-2">Prioritise retention outreach by the revenue each account puts at risk.</p>
+      <p class="text-sm text-slate-700 mt-3">A Random Forest model scored 7,043 subscription accounts against a deterministic SQL rule, with a ranked outreach list for account managers.</p>
+      <p class="mt-auto pt-4 text-blue-900 font-semibold">+9.5% more at-risk revenue captured than the rule baseline, ROC-AUC 0.845</p>
+    </article>
+    <article class="card p-7 flex flex-col">
+      <h3 class="text-lg font-bold text-slate-900">Experimentation decision engine</h3>
+      <p class="text-sm text-slate-600 mt-2">Decide whether a checkout change ships, with statistical evidence.</p>
+      <p class="text-sm text-slate-700 mt-3">Cleaned 290,584 users, ran a two-proportion Z-test with confidence intervals, and packaged it as a Streamlit app product teams can use themselves.</p>
+      <p class="mt-auto pt-4 text-blue-900 font-semibold">Clear hold recommendation (p = 0.19) and a self-service tool for future tests</p>
+    </article>
+    <article class="card p-7 flex flex-col">
+      <h3 class="text-lg font-bold text-slate-900">Payment fraud and anomaly monitor</h3>
+      <p class="text-sm text-slate-600 mt-2">Find suspicious transactions without flooding analysts with false alerts.</p>
+      <p class="text-sm text-slate-700 mt-3">An unsupervised Isolation Forest across 284,807 transactions, benchmarked against a fixed-amount compliance rule, with a prioritised investigation queue.</p>
+      <p class="mt-auto pt-4 text-blue-900 font-semibold">31.7% of fraud caught vs 0.6% for the static rule, with 57% fewer alerts</p>
+    </article>
+    <article class="card p-7 flex flex-col">
+      <h3 class="text-lg font-bold text-slate-900">Weekly demand forecasting</h3>
+      <p class="text-sm text-slate-600 mt-2">See seasonal peaks early enough to plan inventory and carrier capacity.</p>
+      <p class="text-sm text-slate-700 mt-3">Gradient boosting with leak-free lag and calendar features over 209 weeks, evaluated chronologically against a moving-average planning baseline.</p>
+      <p class="mt-auto pt-4 text-blue-900 font-semibold">Forecast error (MAPE) cut from 46.5% to 33.1%</p>
+    </article>
+    <article class="card p-7 flex flex-col">
+      <h3 class="text-lg font-bold text-slate-900">Customer RFM segmentation</h3>
+      <p class="text-sm text-slate-600 mt-2">Give each customer group its own marketing action.</p>
+      <p class="text-sm text-slate-700 mt-3">Compared spend quartiles with K-Means clustering on recency, frequency and monetary value across 793 customers.</p>
+      <p class="mt-auto pt-4 text-blue-900 font-semibold">68 top-tier customers (8.6%) drive 27.8% of revenue; 99 dormant accounts isolated for win-back</p>
+    </article>
+    <article class="card p-7 flex flex-col">
+      <h3 class="text-lg font-bold text-slate-900">E-commerce data warehouse and funnel analytics</h3>
+      <p class="text-sm text-slate-600 mt-2">A trusted data model with the funnel and retention metrics on top.</p>
+      <p class="text-sm text-slate-700 mt-3">Remodelled 99,441 raw orders into a star schema in Oracle, with automated SQL checks for duplicate keys, null or negative revenue and orphan records.</p>
+      <p class="mt-auto pt-4 text-blue-900 font-semibold">Revealed that 97.0% of buyers order only once, the largest retention opportunity</p>
+    </article>
+  </div>
+  <div class="mt-8 text-center">
+    <a href="https://github.com/UgoHenry" target="_blank" rel="noopener" class="inline-block px-5 py-2.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white font-semibold">See all projects and code on GitHub</a>
+  </div>
+</section>
+
+<section id="approach" class="py-16 bg-white border-y border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-3xl font-bold text-slate-900 mb-10">How an engagement works</h2>
+    <ol class="grid md:grid-cols-4 gap-6">
+      <li><div class="w-9 h-9 rounded-full bg-blue-900 text-white font-bold flex items-center justify-center mb-3">1</div><h3 class="font-bold text-slate-900">Discovery call</h3><p class="text-sm text-slate-600 mt-1">A free, no-obligation conversation about your goals, systems and constraints.</p></li>
+      <li><div class="w-9 h-9 rounded-full bg-blue-900 text-white font-bold flex items-center justify-center mb-3">2</div><h3 class="font-bold text-slate-900">Scope and proposal</h3><p class="text-sm text-slate-600 mt-1">A written scope with deliverables, timeline and fixed-fee or day-rate terms.</p></li>
+      <li><div class="w-9 h-9 rounded-full bg-blue-900 text-white font-bold flex items-center justify-center mb-3">3</div><h3 class="font-bold text-slate-900">Delivery</h3><p class="text-sm text-slate-600 mt-1">Short iterations with regular demos, so you see progress and can steer early.</p></li>
+      <li><div class="w-9 h-9 rounded-full bg-blue-900 text-white font-bold flex items-center justify-center mb-3">4</div><h3 class="font-bold text-slate-900">Handover</h3><p class="text-sm text-slate-600 mt-1">Documentation and walkthroughs so your team can own and extend the result.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="about" class="py-16">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Leadership &amp; Governance</span>
+    <h2 class="text-3xl font-bold text-slate-900 mt-2 mb-4">Built on Enterprise Rigor &amp; Practical Execution</h2>
+    <p class="text-slate-600 leading-relaxed max-w-3xl mx-auto">
+      Registered in Riga, Latvia as <strong>SIA Benics Digital Solutions</strong> and led by <strong>Ugochukwu Henry Emenike</strong> (M.Sc. Business Informatics, Certified Salesforce Administrator), our practice brings over a decade of hands-on delivery across financial workflow automation, enterprise ETL and data quality engineering, SAP/ERP consulting, digital marketing analytics, and multi-terabyte geophysical data processing.
+    </p>
+  </div>
+</section>
+
+<section id="contact" class="pb-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="grid lg:grid-cols-5 gap-12">
+    <div class="lg:col-span-2 space-y-5">
+      <h2 class="text-3xl font-bold text-slate-900">Let’s discuss your project</h2>
+      <p class="text-slate-600 text-sm leading-relaxed">Whether you need an interim business analyst, a data engineer, ERP or CRM optimisation, or a full project delivered, write to us. We reply within one business day.</p>
+      <div class="card p-4 text-sm"><div class="font-semibold text-slate-900">Registered entity</div><div class="text-slate-600">SIA Benics Digital Solutions, Riga, Latvia (EU)<br>Registration No. 40203794083</div></div>
+      <div class="card p-4 text-sm"><div class="font-semibold text-slate-900">Email</div><a href="mailto:contact@benicsdigitalsolutions.com" class="text-teal-700 font-semibold hover:underline">contact@benicsdigitalsolutions.com</a></div>
+      <div class="card p-4 text-sm"><div class="font-semibold text-slate-900">WhatsApp (chat only)</div><a href="https://wa.me/37120662711" target="_blank" rel="noopener" class="text-teal-700 font-semibold hover:underline">+371 20662711</a></div>
+      <div class="card p-4 text-sm"><div class="font-semibold text-slate-900">Profiles</div>
+        <div class="flex flex-wrap gap-x-4 mt-1 font-medium text-blue-900">
+          <a href="https://linkedin.com/in/UgochukwuHenryEmenike" target="_blank" rel="noopener" class="hover:underline">LinkedIn</a>
+          <a href="https://github.com/UgoHenry" target="_blank" rel="noopener" class="hover:underline">GitHub</a>
+          <a href="https://www.facebook.com/BenicsDigitalSolutions/" target="_blank" rel="noopener" class="hover:underline">Facebook</a>
+        </div></div>
+    </div>
+    <div class="lg:col-span-3 card p-8">
+      <h3 class="text-xl font-bold text-slate-900 mb-6">Project or consultancy inquiry</h3>
+      <form id="cf" action="https://formspree.io/f/mzerboko" method="POST" class="space-y-5">
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div><label for="name" class="lbl">Your name *</label><input class="field" type="text" id="name" name="name" required placeholder="Jane Doe"></div>
+          <div><label for="email" class="lbl">Work email *</label><input class="field" type="email" id="email" name="email" required placeholder="jane@company.com"></div>
         </div>
-        <div class="bg-slate-50 rounded-xl p-6 border border-slate-200 space-y-4">
-          <div>
-            <div class="text-2xl font-extrabold text-blue-900">+940 Cases</div>
-            <div class="text-xs text-slate-600">Additional high-risk cases identified per 10,000 outreach screenings</div>
-          </div>
-          <div class="border-t border-slate-200 pt-3">
-            <div class="text-2xl font-extrabold text-teal-700">&lt; 2 Seconds</div>
-            <div class="text-xs text-slate-600">Interactive dashboard query response via pre-aggregated Parquet tables</div>
-          </div>
-          <div class="border-t border-slate-200 pt-3">
-            <div class="text-2xl font-extrabold text-slate-900">100% Auditable</div>
-            <div class="text-xs text-slate-600">Full governance documentation, ethical Model Card & Board report</div>
-          </div>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div><label for="company" class="lbl">Company or organisation</label><input class="field" type="text" id="company" name="company" placeholder="Company Ltd."></div>
+          <div><label for="service" class="lbl">Primary service needed</label>
+            <select class="field" id="service" name="service">
+              <option value="Data Engineering & Analytics">Data engineering and analytics</option>
+              <option value="Business & Process Analysis">Business and process analysis</option>
+              <option value="ERP / CRM Consulting">ERP and CRM (SAP, Dynamics, Salesforce)</option>
+              <option value="Digital Marketing & Analytics">Digital marketing and analytics</option>
+              <option value="Geophysical Data Processing">Geophysical and seismic data processing</option>
+              <option value="IT Consulting / General Contracting">IT consultancy or general B2B contracting</option>
+            </select></div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT / LEADERSHIP -->
-  <section id="about" class="py-16 bg-white border-y border-slate-200">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Leadership & Governance</span>
-      <h2 class="text-3xl font-bold text-slate-900 mt-2 mb-4">Built on Enterprise Rigor & Practical Execution</h2>
-      <p class="text-slate-600 leading-relaxed max-w-3xl mx-auto">
-        Registered in Riga, Latvia as <strong>SIA Benics Digital Solutions</strong> and led by <strong>Ugochukwu Henry Emenike</strong> (M.Sc. Business Informatics, Certified Salesforce Administrator), our practice brings over a decade of hands-on delivery across biomedical research institutions, automotive ETL engineering (BMW analytics), financial workflow automation, SAP/ERP consulting, and multi-terabyte geophysical data processing.
-      </p>
-    </div>
-  </section>
-
-  <!-- CONTACT US / WRITE US SECTION -->
-  <section id="contact" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid lg:grid-cols-5 gap-12">
-      <!-- Left Contact Details -->
-      <div class="lg:col-span-2 space-y-6">
-        <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Get In Touch</span>
-        <h2 class="text-3xl font-bold text-slate-900">Let’s Discuss Your Project or Contract</h2>
-        <p class="text-slate-600 text-sm leading-relaxed">
-          Whether you need an interim Business Analyst, a dedicated Data Engineer, ERP/CRM process optimization, or end-to-end project contracting, write to us and we will respond within one business day.
-        </p>
-
-        <div class="space-y-4 pt-2 text-sm">
-          <div class="p-4 rounded-xl bg-white border border-slate-200">
-            <div class="font-semibold text-slate-900">Registered Legal Entity</div>
-            <div class="text-slate-600">SIA Benics Digital Solutions • Riga, Latvia (EU)</div>
-          </div>
-          <div class="p-4 rounded-xl bg-white border border-slate-200">
-            <div class="font-semibold text-slate-900">Email</div>
-            <div class="mt-1">
-              <a href="mailto:contact@benicsdigitalsolutions.com" class="inline-flex items-center text-teal-700 font-semibold hover:underline">
-                contact@benicsdigitalsolutions.com
-              </a>
-            </div>
-          </div>
-          <div class="p-4 rounded-xl bg-white border border-slate-200">
-            <div class="font-semibold text-slate-900">Business WhatsApp (Chat Only)</div>
-            <div class="mt-1">
-              <a href="https://wa.me/37120662711" target="_blank" rel="noopener" class="inline-flex items-center text-teal-700 font-semibold hover:underline">
-                +371 20662711 (WhatsApp Only) →
-              </a>
-            </div>
-          </div>
-          <div class="p-4 rounded-xl bg-white border border-slate-200">
-            <div class="font-semibold text-slate-900">Professional Profiles</div>
-            <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-1">
-              <a href="https://linkedin.com/in/UgochukwuHenryEmenike" target="_blank" rel="noopener" class="text-blue-900 font-medium hover:underline">LinkedIn</a>
-              <span class="text-slate-300">|</span>
-              <a href="https://github.com/UgoHenry" target="_blank" rel="noopener" class="text-blue-900 font-medium hover:underline">GitHub Portfolio</a>
-              <span class="text-slate-300">|</span>
-              <a href="https://www.facebook.com/BenicsDigitalSolutions/" target="_blank" rel="noopener" class="text-blue-900 font-medium hover:underline">Facebook</a>
-            </div>
-          </div>
+        <div><label for="message" class="lbl">Project scope or inquiry *</label><textarea class="field" id="message" name="message" rows="4" required placeholder="Tell us briefly about your goals, timeline or contract requirements."></textarea></div>
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <button type="submit" class="px-6 py-3 rounded-lg bg-blue-900 hover:bg-blue-800 text-white font-semibold text-sm">Send inquiry</button>
+          <a href="https://wa.me/37120662711" target="_blank" rel="noopener" class="text-sm font-medium text-teal-700 hover:text-teal-900">Or message us on WhatsApp</a>
         </div>
-      </div>
-
-      <!-- Right "Write Us" Form -->
-      <div class="lg:col-span-3 bg-white rounded-2xl p-8 border border-slate-200 shadow-sm">
-        <h3 class="text-xl font-bold text-slate-900 mb-6">Write Us — Project & Consultancy Inquiry</h3>
-        <form action="https://formspree.io/f/mzerboko" method="POST" class="space-y-5">
-          <div class="grid sm:grid-cols-2 gap-5">
-            <div>
-              <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Your Name *</label>
-              <input type="text" id="name" name="name" required placeholder="Jane Doe"
-                class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-900 focus:border-blue-900 outline-none text-sm" />
-            </div>
-            <div>
-              <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Work Email *</label>
-              <input type="email" id="email" name="email" required placeholder="jane@company.com"
-                class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-900 focus:border-blue-900 outline-none text-sm" />
-            </div>
-          </div>
-
-          <div class="grid sm:grid-cols-2 gap-5">
-            <div>
-              <label for="company" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Company / Organization</label>
-              <input type="text" id="company" name="company" placeholder="Company Ltd."
-                class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-900 focus:border-blue-900 outline-none text-sm" />
-            </div>
-            <div>
-              <label for="service" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Primary Service Needed</label>
-              <select id="service" name="service"
-                class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-900 focus:border-blue-900 outline-none text-sm bg-white">
-                <option value="Data Engineering & ETL">Data Engineering, Cleaning & Management</option>
-                <option value="Business & Process Analysis">Business & Process Analysis (BPMN / LEAN)</option>
-                <option value="Data Analysis & BI">Data Analysis, Dashboards & Predictive ML</option>
-                <option value="ERP / CRM Consulting">ERP (SAP / Dynamics) & CRM (Salesforce)</option>
-                <option value="Digital Marketing & Forms">Digital Marketing, Forms & Sales Retention</option>
-                <option value="Geophysical Data Processing">Geophysical / Seismic Data Processing</option>
-                <option value="IT Consulting / General Contracting">IT Consultancy / General B2B Contracting</option>
-              </select>
-            </div>
-          </div>
-
-          <div>
-            <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Project Scope or Inquiry *</label>
-            <textarea id="message" name="message" rows="4" required placeholder="Tell us briefly about your goals, timeline, or contract requirements..."
-              class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-900 focus:border-blue-900 outline-none text-sm"></textarea>
-          </div>
-
-          <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
-            <button type="submit" class="px-6 py-3 rounded-lg bg-blue-900 hover:bg-blue-800 text-white font-semibold text-sm transition shadow-sm">
-              Send Inquiry
-            </button>
-            <a href="https://wa.me/37120662711" target="_blank" rel="noopener" class="text-xs font-medium text-teal-700 hover:text-teal-900">
-              Or message us directly on WhatsApp →
-            </a>
-          </div>
-        </form>
-      </div>
+        <p class="text-xs text-slate-500">We use your details only to reply to your inquiry. See our <a href="privacy.html" class="underline">privacy policy</a>.</p>
+        <p id="cm" role="status" class="text-sm font-medium text-teal-700"></p>
+      </form>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- FOOTER -->
-  <footer class="bg-slate-950 text-slate-400 py-10 text-sm">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
-      <div>
-        <span class="text-white font-semibold">SIA Benics Digital Solutions</span> • Registered in Latvia (EU)
-      </div>
-      <div class="flex items-center gap-4 text-xs">
-        <a href="mailto:contact@benicsdigitalsolutions.com" class="hover:text-white transition">contact@benicsdigitalsolutions.com</a>
-        <span class="text-slate-700">|</span>
-        <a href="https://www.facebook.com/BenicsDigitalSolutions/" target="_blank" rel="noopener" class="hover:text-white transition">Facebook</a>
-      </div>
-      <div class="text-xs text-slate-500">
-        © 2026 SIA Benics Digital Solutions. All rights reserved.
-      </div>
+<footer class="bg-slate-950 text-slate-400 py-10 text-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+    <div><span class="text-white font-semibold">SIA Benics Digital Solutions</span><br>Reg. No. 40203794083 · Riga, Latvia (EU)</div>
+    <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs">
+      <a href="mailto:contact@benicsdigitalsolutions.com" class="hover:text-white">contact@benicsdigitalsolutions.com</a>
+      <a href="privacy.html" class="hover:text-white">Privacy policy</a>
+      <a href="#" id="cs" class="hover:text-white">Cookie settings</a>
+      <a href="https://www.facebook.com/BenicsDigitalSolutions/" target="_blank" rel="noopener" class="hover:text-white">Facebook</a>
     </div>
-  </footer>
+    <div class="text-xs text-slate-500">© 2026 SIA Benics Digital Solutions. All rights reserved.</div>
+  </div>
+</footer>
 
+<div id="cb" hidden class="fixed bottom-0 inset-x-0 z-[60] bg-slate-900 text-slate-200 text-sm p-4 shadow-2xl">
+  <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+    <p class="max-w-3xl">We use optional cookies to measure which ads and pages bring useful inquiries. They load only if you accept. <a href="privacy.html" class="underline">Privacy policy</a></p>
+    <div class="flex gap-2"><button id="cn" class="px-4 py-2 rounded-lg border border-slate-500 hover:bg-slate-800">Reject</button><button id="cy" class="px-4 py-2 rounded-lg bg-teal-400 text-slate-950 font-semibold hover:bg-teal-300">Accept</button></div>
+  </div>
+</div>
+<script>
+(function(){
+  // Paste your IDs between the quotes. Leave a value empty to skip that platform.
+  var CFG={
+    google:'',        // Google tag ID, e.g. AW-123456789
+    googleConv:'',    // Conversion, e.g. AW-123456789/AbC-D_efG
+    meta:'',          // Meta Pixel ID
+    linkedin:'',      // LinkedIn Partner ID
+    linkedinConv:''   // LinkedIn conversion ID (number)
+  };
+  var K='bds_consent',loaded=false,cb=document.getElementById('cb');
+  function get(){try{return localStorage.getItem(K)}catch(e){return null}}
+  function set(v){try{localStorage.setItem(K,v)}catch(e){}}
+  function load(){
+    if(loaded)return;loaded=true;
+    if(CFG.google){var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+CFG.google;document.head.appendChild(g);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',CFG.google);}
+    if(CFG.meta){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',CFG.meta);fbq('track','PageView');}
+    if(CFG.linkedin){window._linkedin_partner_id=CFG.linkedin;window._linkedin_data_partner_ids=window._linkedin_data_partner_ids||[];window._linkedin_data_partner_ids.push(CFG.linkedin);if(!window.lintrk){window.lintrk=function(a,b){window.lintrk.q.push([a,b])};window.lintrk.q=[];}var l=document.createElement('script');l.async=true;l.src='https://snap.licdn.com/li.lms-analytics/insight.min.js';document.head.appendChild(l);}
+  }
+  function trackLead(){
+    if(get()!=='yes')return;
+    try{
+      if(window.gtag&&CFG.googleConv)gtag('event','conversion',{send_to:CFG.googleConv});
+      if(window.fbq)fbq('track','Lead');
+      if(window.lintrk&&CFG.linkedinConv)lintrk('track',{conversion_id:CFG.linkedinConv});
+    }catch(e){}
+  }
+  if(get()==='yes')load();else if(get()===null)cb.hidden=false;
+  document.getElementById('cy').onclick=function(){set('yes');cb.hidden=true;load();};
+  document.getElementById('cn').onclick=function(){var was=get();set('no');cb.hidden=true;if(was==='yes')location.reload();};
+  document.getElementById('cs').onclick=function(e){e.preventDefault();cb.hidden=false;};
+  document.addEventListener('click',function(e){if(e.target.closest('a[href^="https://wa.me"],a[href^="mailto:"]'))trackLead();});
+  var f=document.getElementById('cf'),m=document.getElementById('cm');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){
+      if(!r.ok)throw 0;
+      f.reset();m.textContent='Thank you. We have your inquiry and will reply within one business day.';trackLead();
+    }).catch(function(){m.textContent='Something went wrong. Please email contact@benicsdigitalsolutions.com instead.';});
+  });
+})();
+</script>
 </body>
 </html>
